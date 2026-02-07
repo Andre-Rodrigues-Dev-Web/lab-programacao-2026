@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styled Components CSS</title>
+  </head>
+  <body>
+    <swim-lane>
+      <section>
+        <h2>Título do card</h2>
+        <p>Descrição do card</p>
+        <a href="/product">Saiba mais</a>
+      </section>
+      <img src="product.jpg" alt="Product image" />
+    </swim-lane>
+
+    <style>
+      swim-lane {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        color: white;
+        background: black;
+        padding: 1rem;
+        border-radius: 16px;
+
+        h2 {
+          color: red;
+        }
+
+        p {
+          color: blue;
+        }
+
+        a {
+          color: green;
+        }
+      }
+      @media (width <= 650px) {
+        swim-lane {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </body>
+</html>
